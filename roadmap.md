@@ -1,0 +1,1 @@
+- [ ] Update only the favicon/logo and social-sharing image from the two attached images; leave app behavior and backend unchanged.
