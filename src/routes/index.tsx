@@ -1,4 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, ClientOnly } from "@tanstack/react-router";
+import { lazy, Suspense } from "react";
 
 // Reel Hole's homepage shares the attached branding board image.
 export const Route = createFileRoute("/")({
@@ -17,18 +18,21 @@ export const Route = createFileRoute("/")({
   }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+const ReelHoleApp = lazy(() => import("@/reelhole/ReelHoleApp"));
+const hasKeys = Boolean(import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY);
+
 function Index() {
+  if (!hasKeys)
+    return (
+      <div style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 24, textAlign: "center" }}>
+        <p>Reel Hole needs its sign-in connection keys (VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY) to open.</p>
+      </div>
+    );
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <ClientOnly fallback={<div className="boot hand big">Opening REEL HOLE…</div>}>
+      <Suspense fallback={<div className="boot hand big">Opening REEL HOLE…</div>}>
+        <ReelHoleApp />
+      </Suspense>
+    </ClientOnly>
   );
 }
