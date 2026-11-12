@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 export type Tone = 'peach' | 'pink' | 'lilac' | 'blue'
 export type DoodleName = 'cup' | 'bow' | 'plane' | 'laptop' | 'smile' | 'mark'
 export type Folder = { id: string; name: string; color: Tone; doodle: DoodleName }

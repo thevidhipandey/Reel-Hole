@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { supabase } from '../lib/supabase'

@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import { useEffect, useState } from 'react'
 import type { Session } from '@supabase/supabase-js'
 import { supabase } from './lib/supabase'

@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import { useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
 import type { Library } from '../store'

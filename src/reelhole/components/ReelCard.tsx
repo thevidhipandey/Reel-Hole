@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import type { CSSProperties } from 'react'
 import type { Folder, Reel } from '../types'
 import { Clip, Doodle, Icon, Tape } from './Scrap'

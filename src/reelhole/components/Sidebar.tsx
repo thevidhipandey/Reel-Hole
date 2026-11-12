@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import type { View } from '../types'
 import { Icon } from './Scrap'
 

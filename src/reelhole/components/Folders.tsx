@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import type { Library } from '../store'
 import { Doodle, Icon, Sparkles, Tape, Torn } from './Scrap'
 

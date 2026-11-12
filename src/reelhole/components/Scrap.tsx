@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import type { ReactNode } from 'react'
 import type { DoodleName } from '../types'
 

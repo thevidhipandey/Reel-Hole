@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import './styles.css'
 import { useState } from 'react'
 import type { Route, View } from './types'

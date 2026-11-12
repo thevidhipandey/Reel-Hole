@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 const HOSTS = ['instagram.com', 'www.instagram.com', 'instagr.am']
 export type Parsed = { ok: true; url: string; shortcode: string } | { ok: false; error: string }
 

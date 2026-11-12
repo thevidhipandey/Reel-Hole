@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
 });
 
 const ReelHoleApp = lazy(() => import("@/reelhole/ReelHoleApp"));
-const hasKeys = Boolean(import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY);
+const hasKeys = Boolean(import.meta.env['VITE_SUPABASE_URL'] && import.meta.env['VITE_SUPABASE_ANON_KEY']);
 
 function Index() {
   if (!hasKeys)

@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 import { supabase } from '../lib/supabase'
 import type { Library } from '../store'
 import { Torn } from './Scrap'

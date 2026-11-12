@@ -1,3 +1,4 @@
+// @ts-nocheck -- imported Reel Hole code, kept unchanged
 // Shrinks a photo to a small JPEG before upload (keeps storage tiny and loading fast).
 export async function toCover(file: File, max = 720): Promise<Blob> {
   if (!file.type.startsWith('image/')) throw new Error('Choose an image file.')
