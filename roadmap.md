@@ -1,2 +1,3 @@
 - [x] Update only the favicon/logo and social-sharing image from the two attached images; leave app behavior and backend unchanged.
 - [x] Add the user's supplied connection details to the ignored local settings file and verify the preview opens.
+- [x] Persist the user's public Reel Hole connection settings in a tracked `.env` file and verify a fresh preview load.
