@@ -17,7 +17,7 @@ h1,h2,h3{font-family:var(--serif);margin:0}.hand{font-family:var(--hand);font-we
 select,input,textarea{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px}
 .card{background:#fff;padding:10px 10px 14px;box-shadow:0 10px 20px rgba(64,55,68,.16);position:relative;transform:rotate(var(--r,0deg));transition:transform .2s,box-shadow .2s}.grid .card:hover{transform:translateY(-4px) rotate(var(--r,0deg));box-shadow:0 14px 26px rgba(64,55,68,.2)}
-.cover{height:190px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;background:var(--bg);border:2px dashed rgba(64,55,68,.18);position:relative;text-decoration:none;font-size:20px}.playdot{position:absolute;right:8px;bottom:8px;background:var(--ivory);border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
+.cover{height:150px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;background:var(--bg);border:2px dashed rgba(64,55,68,.18);position:relative;text-decoration:none;font-size:20px}.playdot{position:absolute;right:8px;bottom:8px;background:var(--ivory);border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
 .caption{font-size:21px;line-height:1;margin:8px 0 0}.title{font:600 15px var(--sans);margin:8px 0 2px;line-height:1.3}.meta+.row,.title+.row{margin-top:8px}.row{display:flex;align-items:center;gap:8px;margin-top:6px;flex-wrap:wrap}.row .meta{flex:1;text-align:right}
 .tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--tender)}.tag-peach{background:var(--peach)}.tag-pink{background:var(--pink)}.tag-lilac{background:var(--lilac)}.tag-blue{background:var(--blue)}
 .heart{border:0;background:none;padding:4px;color:var(--rose);display:grid}.heart.on svg{animation:pop .3s}@keyframes pop{50%{transform:scale(1.35)}}
@@ -41,3 +41,8 @@ label,legend{font-weight:600;font-size:14px;display:flex;flex-direction:column;g
 .boot{min-height:50vh;display:grid;place-items:center}.banner{background:#fff;border-left:6px solid var(--rose);padding:10px 14px;margin-bottom:16px;display:flex;gap:12px;justify-content:space-between;box-shadow:0 3px 8px rgba(64,55,68,.12)}.settings{padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;max-width:560px}
 .logo{letter-spacing:.06em;font-size:24px}.tagline{font-size:23px}
 .brand{font:700 30px var(--serif);letter-spacing:.08em}.authcard .tag{margin:-6px 0 6px;color:var(--muted)}
+/* Cards: title only. Cards without a cover get a small doodle tab instead of an empty box. */
+.cover.bare{height:84px;border:0;box-shadow:inset 0 0 0 1px rgba(64,55,68,.06)}
+.doodle-tape{position:relative;display:grid;place-items:center;width:64px;height:44px;background:var(--ivory);box-shadow:0 2px 5px rgba(64,55,68,.15);transform:rotate(-2deg)}
+.doodle-tape::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-22px;width:44px;height:14px;background:var(--pink);opacity:.85}
+.title{margin-top:10px}
